@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.5" fill="#bec5de"/></pattern>
+<g id="sheet" stroke="#121b39" stroke-width="3" stroke-linejoin="round"><path fill="#121b39" d="M35 143 250 35 465 143v12L250 263 35 155Z"/><path d="M35 143 250 35 465 143 250 251Z"/></g>
+</defs>
+<rect width="500" height="420" fill="url(#dots)" rx="90"/>
+<use href="#sheet" y="136" fill="#b8ed75"/>
+<use href="#sheet" y="68" fill="#fff"/>
+<use href="#sheet" fill="#344fff"/>
+<g transform="matrix(1 .5 -1 .5 250 35)" fill="none" stroke="white" stroke-width="13" stroke-linejoin="round"><path d="M76 74 42 108 76 142M139 74 173 108 139 142M119 58 95 158"/></g>
+<path fill="#121b39" d="M65 24q3 37 37 40-34 4-37 40-4-36-37-40 33-3 37-40M418 317q3 28 29 30-26 3-29 30-3-27-29-30 26-2 29-30"/>
+</svg>
